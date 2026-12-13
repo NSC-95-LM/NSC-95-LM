@@ -57,3 +57,62 @@ I’m curious about the entire journey of a website — from designing and devel
 ---
 [![Profile Views](https://komarev.com/ghpvc/?username=NSC-95-LM)](https://visitcount.itsvg.in)
 <br><br>
+
+
+# Nishesh Chauhan
+**Full-Stack Web Developer (MERN) | Frontend Engineer | Digital Growth Strategist**
+
+I build responsive, full-stack web applications with a focus on clean architecture, intuitive user interfaces, and measurable performance. With a background bridging modern web engineering and digital marketing, I approach development from both a technical and user-acquisition perspective—ensuring products are not only scalable under the hood, but also optimized for visibility, conversion, and engagement.
+
+---
+
+### Core Competencies
+* **Frontend Engineering:** Developing responsive, component-driven interfaces using React, TypeScript, Tailwind CSS, and modern JavaScript (ES6+).
+* **Backend & Database Architecture:** Designing RESTful APIs, authentication workflows, and relational/NoSQL data models with Node.js, Express, Python (Django/Flask), MongoDB, and MySQL.
+* **Deployment & DevOps:** Configuring CI/CD pipelines, environment management, and cloud deployments across Vercel, Render, and Netlify.
+* **Technical SEO & Digital Growth:** Aligning web architecture with performance metrics, analytics, and search visibility to drive organic and paid user acquisition.
+
+---
+
+### Technical Stack
+
+**Languages**
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+**Frameworks & Libraries**
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+
+**Databases & Cloud Platforms**
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
+
+---
+
+### Featured Projects
+* **[ResortEase](https://github.com/NSC-95-LM)** — Full-stack resort reservation and management platform built with Python, MySQL, and Razorpay payment integration.
+* **[MERN Task Manager](https://github.com/NSC-95-LM)** — End-to-end task management application featuring a RESTful Express/MongoDB backend deployed on Render and a React frontend hosted on Vercel.
+* **[Library Management System](https://github.com/NSC-95-LM/library-management-system)** — Structured catalog and inventory tracking system designed for streamlined record operations.
+
+---
+
+### GitHub Metrics
+![Nishesh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=NSC-95-LM&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NSC-95-LM&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+### Connect With Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nishesh-chauhan-56975b237)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:chauhan.nishesh@outlook.com)
